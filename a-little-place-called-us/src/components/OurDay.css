@@ -1,0 +1,183 @@
+
+.our-day-section {
+  padding: 110px 9%;
+  background: #fff5f3;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.our-day-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.our-day-section .eyebrow {
+  color: #bd8c96;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.our-day-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 5vw, 52px);
+  font-weight: 400;
+  color: #59464b;
+  margin-bottom: 18px;
+}
+
+.our-day-section h2 em {
+  color: #c78d9a;
+}
+
+.our-day-description {
+  max-width: 480px;
+  margin: 0 auto;
+  color: #927e82;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.calendar-heart {
+  width: 180px;
+  height: 180px;
+  margin: 55px auto 45px;
+  background: #ffffff;
+  border: 1px solid #f0d9dc;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 12px 35px rgba(174, 119, 130, 0.10);
+  position: relative;
+}
+
+.calendar-month {
+  color: #bd8c96;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.calendar-date {
+  font-family: 'Playfair Display', serif;
+  font-size: 62px;
+  line-height: 1.15;
+  color: #59464b;
+}
+
+.calendar-year {
+  color: #a58d91;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.calendar-heart-icon {
+  position: absolute;
+  right: 15px;
+  top: 12px;
+  color: #d39ba6;
+  font-size: 25px;
+}
+
+.countdown-label {
+  color: #bd8c96;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.countdown-container {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.countdown-box {
+  width: 105px;
+  padding: 22px 10px;
+  background: #ffffff;
+  border: 1px solid #f0dfe0;
+  border-radius: 12px;
+  box-shadow: 0 8px 22px rgba(174, 119, 130, 0.07);
+}
+
+.countdown-box strong {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 35px;
+  font-weight: 400;
+  color: #76545d;
+}
+
+.countdown-box span {
+  display: block;
+  margin-top: 5px;
+  color: #aa9297;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.our-day-message {
+  max-width: 470px;
+  margin: 0 auto;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #f0dfe0;
+  border-radius: 14px;
+}
+
+.our-day-message h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 400;
+  color: #76545d;
+  margin-bottom: 12px;
+}
+
+.our-day-message p {
+  color: #927e82;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.our-day-bottom {
+  margin-top: 65px;
+  color: #b78a94;
+}
+
+.our-day-bottom span {
+  font-size: 30px;
+}
+
+.our-day-bottom p {
+  margin-top: 10px;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 15px;
+}
+
+@media (max-width: 500px) {
+  .our-day-section {
+    padding: 80px 6%;
+  }
+
+  .countdown-container {
+    gap: 10px;
+  }
+
+  .countdown-box {
+    width: 76px;
+    padding: 17px 5px;
+  }
+
+  .countdown-box strong {
+    font-size: 28px;
+  }
+
+  .countdown-box span {
+    font-size: 10px;
+  }
+}

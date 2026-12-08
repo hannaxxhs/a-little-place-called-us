@@ -1,0 +1,178 @@
+
+.memories-section {
+  padding: 90px 9%;
+  background: #fffaf7;
+}
+
+.memories-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.memories-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 5vw, 52px);
+  font-weight: 500;
+  color: #654e50;
+  margin-bottom: 15px;
+}
+
+.memories-heading h2 em {
+  color: #d99aaa;
+}
+
+.memories-heading > p:last-child {
+  color: #987d7d;
+  font-size: 13px;
+}
+
+.memories-grid {
+  max-width: 900px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+.memory-card {
+  min-width: 0;
+  background: white;
+  padding: 10px 10px 18px;
+  box-shadow: 0 12px 35px #8c65651a;
+  text-align: center;
+  transition: transform .3s ease;
+}
+
+.memory-1 {
+  transform: rotate(-3deg);
+}
+
+.memory-2 {
+  transform: rotate(2deg);
+  margin-top: 20px;
+}
+
+.memory-3 {
+  transform: rotate(-2deg);
+}
+
+.memory-4 {
+  transform: rotate(3deg);
+  margin-top: 20px;
+}
+
+.memory-card:hover {
+  transform: rotate(0) translateY(-8px);
+}
+
+.memory-photo {
+  width: 100%;
+  height: 150px;
+  position: relative;
+  overflow: hidden;
+  background: #f9e8e5;
+}
+
+.memory-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.photo-placeholder {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: #cb98a0;
+  background: linear-gradient(135deg, #f8e4e0, #fdf2eb);
+}
+
+.photo-placeholder span {
+  font-size: 40px;
+}
+
+.photo-placeholder small {
+  font-size: 9px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.memory-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #76595c;
+  margin: 14px 0 6px;
+}
+
+.memory-card > p {
+  font-size: 10px;
+  color: #a58b8a;
+  line-height: 1.6;
+}
+
+.memories-footer {
+  text-align: center;
+  margin-top: 45px;
+  color: #bd9299;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .memories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 520px;
+    gap: 30px;
+  }
+
+  .memory-photo {
+    height: 180px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+  .memories-section {
+    padding: 70px 8%;
+  }
+
+  .memories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 360px;
+    gap: 20px;
+  }
+
+  .memory-card {
+    padding: 8px 8px 14px;
+    margin-top: 0;
+  }
+
+  .memory-1,
+  .memory-2,
+  .memory-3,
+  .memory-4 {
+    transform: rotate(-1deg);
+  }
+
+  .memory-photo {
+    height: 125px;
+  }
+
+  .memory-card h3 {
+    font-size: 13px;
+    margin: 10px 0 5px;
+  }
+
+  .memory-card > p {
+    font-size: 9px;
+  }
+}
